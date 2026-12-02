@@ -2,19 +2,15 @@
 
 [Slovensky](README.md) · **English**
 
+### ⬇️ Download the latest version
+
+**[🪟 Windows – etfinsim.exe](https://github.com/vecolam-wq/etfinsim-releases/releases/latest/download/etfinsim.exe)** &nbsp;·&nbsp; **[🤖 Android – etfinsim.apk](https://github.com/vecolam-wq/etfinsim-releases/releases/latest/download/etfinsim.apk)** &nbsp;·&nbsp; **[🌐 Web version](https://etfinsim.netlify.app)** (also iPhone, Mac)
+
+All versions and changes: [Releases](https://github.com/vecolam-wq/etfinsim-releases/releases) · How to install: [see below](#installation)
+
 **Your ETF retirement income, tested on 100 years of stock market history.** A free simulator for saving in an accumulating ETF and drawing an income from it, on real S&P 500 history since 1924 – including inflation and fund fees. The app is available in Slovak, Czech and English.
 
 ![Start screen](images/uvod-en.png)
-
-## Download
-
-| Device | Link |
-|---|---|
-| **Windows** | [Download etfinsim.exe](https://github.com/vecolam-wq/etfinsim-releases/releases/latest/download/etfinsim.exe) |
-| **Android** | [Download etfinsim.apk](https://github.com/vecolam-wq/etfinsim-releases/releases/latest/download/etfinsim.apk) |
-| **Browser** (also iPhone, Mac) | [etfinsim.netlify.app](https://etfinsim.netlify.app) – can be installed to your home screen |
-
-The links always point to the latest version. All versions and changes: [Releases](https://github.com/vecolam-wq/etfinsim-releases/releases).
 
 ## What it does
 
