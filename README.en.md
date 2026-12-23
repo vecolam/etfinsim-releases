@@ -4,9 +4,9 @@
 
 ### ⬇️ Download the latest version
 
-**[🪟 Windows – etfinsim.exe](https://github.com/vecolam-wq/etfinsim-releases/releases/latest/download/etfinsim.exe)** &nbsp;·&nbsp; **[🤖 Android – etfinsim.apk](https://github.com/vecolam-wq/etfinsim-releases/releases/latest/download/etfinsim.apk)** &nbsp;·&nbsp; **[🌐 Web version](https://etfinsim.netlify.app)** (also iPhone, Mac)
+**[🪟 Windows – etfinsim.exe](https://github.com/vecolam/etfinsim-releases/releases/latest/download/etfinsim.exe)** &nbsp;·&nbsp; **[🤖 Android – etfinsim.apk](https://github.com/vecolam/etfinsim-releases/releases/latest/download/etfinsim.apk)** &nbsp;·&nbsp; **[🌐 Web version](https://etfinsim.netlify.app)** (also iPhone, Mac)
 
-All versions and changes: [Releases](https://github.com/vecolam-wq/etfinsim-releases/releases) · How to install: [see below](#installation)
+All versions and changes: [Releases](https://github.com/vecolam/etfinsim-releases/releases) · How to install: [see below](#installation)
 
 **Your ETF retirement income, tested on 100 years of stock market history.** A free simulator for saving in an accumulating ETF and drawing an income from it, on real S&P 500 history since 1924 – including inflation and fund fees. The app is available in Slovak, Czech and English.
 
@@ -28,7 +28,7 @@ All versions and changes: [Releases](https://github.com/vecolam-wq/etfinsim-rele
 
 ## Bugs, ideas, questions
 
-Please post them in [Issues](https://github.com/vecolam-wq/etfinsim-releases/issues) (a free GitHub account is needed). For a bug, the app version (menu **? → About**) and a short description of what you did help a lot.
+Please post them in [Issues](https://github.com/vecolam/etfinsim-releases/issues) (a free GitHub account is needed). For a bug, the app version (menu **? → About**) and a short description of what you did help a lot.
 
 ## Support the author
 

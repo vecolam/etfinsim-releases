@@ -4,9 +4,9 @@
 
 ### ⬇️ Stiahnuť najnovšiu verziu
 
-**[🪟 Windows – etfinsim.exe](https://github.com/vecolam-wq/etfinsim-releases/releases/latest/download/etfinsim.exe)** &nbsp;·&nbsp; **[🤖 Android – etfinsim.apk](https://github.com/vecolam-wq/etfinsim-releases/releases/latest/download/etfinsim.apk)** &nbsp;·&nbsp; **[🌐 Webová verzia](https://etfinsim.netlify.app)** (aj iPhone, Mac)
+**[🪟 Windows – etfinsim.exe](https://github.com/vecolam/etfinsim-releases/releases/latest/download/etfinsim.exe)** &nbsp;·&nbsp; **[🤖 Android – etfinsim.apk](https://github.com/vecolam/etfinsim-releases/releases/latest/download/etfinsim.apk)** &nbsp;·&nbsp; **[🌐 Webová verzia](https://etfinsim.netlify.app)** (aj iPhone, Mac)
 
-Všetky verzie a zmeny: [Vydania](https://github.com/vecolam-wq/etfinsim-releases/releases) · Inštalácia: [návod nižšie](#inštalácia)
+Všetky verzie a zmeny: [Vydania](https://github.com/vecolam/etfinsim-releases/releases) · Inštalácia: [návod nižšie](#inštalácia)
 
 **Tvoja renta z ETF, overená na 100 rokoch burzy.** Bezplatný simulátor sporenia v akumulačnom ETF a čerpania renty na skutočnej histórii S&P 500 od roku 1924 – s infláciou aj poplatkami fondu. Appka je po slovensky, česky aj anglicky.
 
@@ -28,7 +28,7 @@ Všetky verzie a zmeny: [Vydania](https://github.com/vecolam-wq/etfinsim-release
 
 ## Chyby, nápady, otázky
 
-Napíš ich do [Issues](https://github.com/vecolam-wq/etfinsim-releases/issues) (treba bezplatný účet na GitHube). Pri chybe pomôže verzia appky (menu **? → O aplikácii**) a krátky popis, čo si robil.
+Napíš ich do [Issues](https://github.com/vecolam/etfinsim-releases/issues) (treba bezplatný účet na GitHube). Pri chybe pomôže verzia appky (menu **? → O aplikácii**) a krátky popis, čo si robil.
 
 ## Podporiť autora
 
