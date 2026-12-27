@@ -4,7 +4,7 @@
 
 ### ⬇️ Download the latest version
 
-**[🪟 Windows – etfinsim.exe](https://github.com/vecolam/etfinsim-releases/releases/latest/download/etfinsim.exe)** &nbsp;·&nbsp; **[🤖 Android – etfinsim.apk](https://github.com/vecolam/etfinsim-releases/releases/latest/download/etfinsim.apk)** &nbsp;·&nbsp; **[🌐 Web version](https://etfinsim.netlify.app)** (also iPhone, Mac)
+**[🪟 Windows (EXE)](https://etfinsim.netlify.app/downloads/etfinsim.exe)** &nbsp;·&nbsp; **[🤖 Android (APK)](https://etfinsim.netlify.app/downloads/etfinsim.apk)** &nbsp;·&nbsp; **[🌐 Web version](https://etfinsim.netlify.app)** (also iPhone, Mac)
 
 All versions and changes: [Releases](https://github.com/vecolam/etfinsim-releases/releases) · How to install: [see below](#installation)
 
@@ -23,8 +23,8 @@ All versions and changes: [Releases](https://github.com/vecolam/etfinsim-release
 
 ## Installation
 
-- **Android:** open `etfinsim.apk` after downloading. Your phone may ask whether to allow installing from this source – allow it for your browser or Files app. Updates install over the old version, your data stays.
-- **Windows:** run `etfinsim.exe`. If a blue "Windows protected your PC" window appears, click **More info → Run anyway** (the installer is not signed with a paid company certificate).
+- **Android:** open `ETFINSiM-….apk` after downloading. Your phone may ask whether to allow installing from this source – allow it for your browser or Files app. Updates install over the old version, your data stays.
+- **Windows:** run `ETFINSiM-Setup-….exe`. If a blue "Windows protected your PC" window appears, click **More info → Run anyway** (the installer is not signed with a paid company certificate).
 
 ## Bugs, ideas, questions
 

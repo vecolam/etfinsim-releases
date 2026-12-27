@@ -4,7 +4,7 @@
 
 ### ⬇️ Stiahnuť najnovšiu verziu
 
-**[🪟 Windows – etfinsim.exe](https://github.com/vecolam/etfinsim-releases/releases/latest/download/etfinsim.exe)** &nbsp;·&nbsp; **[🤖 Android – etfinsim.apk](https://github.com/vecolam/etfinsim-releases/releases/latest/download/etfinsim.apk)** &nbsp;·&nbsp; **[🌐 Webová verzia](https://etfinsim.netlify.app)** (aj iPhone, Mac)
+**[🪟 Windows (EXE)](https://etfinsim.netlify.app/downloads/etfinsim.exe)** &nbsp;·&nbsp; **[🤖 Android (APK)](https://etfinsim.netlify.app/downloads/etfinsim.apk)** &nbsp;·&nbsp; **[🌐 Webová verzia](https://etfinsim.netlify.app)** (aj iPhone, Mac)
 
 Všetky verzie a zmeny: [Vydania](https://github.com/vecolam/etfinsim-releases/releases) · Inštalácia: [návod nižšie](#inštalácia)
 
@@ -23,8 +23,8 @@ Všetky verzie a zmeny: [Vydania](https://github.com/vecolam/etfinsim-releases/r
 
 ## Inštalácia
 
-- **Android:** po stiahnutí otvor `etfinsim.apk`. Telefón sa môže opýtať, či povoliť inštaláciu z tohto zdroja – povoľ to pre prehliadač alebo Súbory. Aktualizácia sa nainštaluje cez starú verziu, údaje zostanú.
-- **Windows:** spusti `etfinsim.exe`. Ak sa ukáže modré okno „Systém Windows chránil váš počítač“, klikni **Ďalšie informácie → Spustiť aj tak** (inštalačka nie je podpísaná plateným firemným certifikátom).
+- **Android:** po stiahnutí otvor `ETFINSiM-….apk`. Telefón sa môže opýtať, či povoliť inštaláciu z tohto zdroja – povoľ to pre prehliadač alebo Súbory. Aktualizácia sa nainštaluje cez starú verziu, údaje zostanú.
+- **Windows:** spusti `ETFINSiM-Setup-….exe`. Ak sa ukáže modré okno „Systém Windows chránil váš počítač“, klikni **Ďalšie informácie → Spustiť aj tak** (inštalačka nie je podpísaná plateným firemným certifikátom).
 
 ## Chyby, nápady, otázky
 
